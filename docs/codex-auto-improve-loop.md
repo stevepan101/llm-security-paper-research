@@ -60,7 +60,7 @@ flowchart TD
 | `AGENTS.md` | 仓库目录、写作和检查约定 |
 | `.github/claude/schemas/*.json` | 各阶段的输出 schema，由 Action 的 `output-schema-file` 传给 Codex |
 | `.github/claude/codex-config.toml` | 运行时的网页检索和沙箱权限配置 |
-| `.github/claude/proxy-models.json` | 代理的模型配置，让 `gpt-6.1-sol` 通过标准 Responses 请求使用文件工具和网页检索 |
+| `.github/claude/proxy-models.json` | 代理的模型配置，让 `gpt-6.2-sol` 和 `gpt-6.1-sol` 通过标准 Responses 请求使用文件工具和网页检索 |
 | `.github/scripts/codex_loop.py` | 胶水脚本，负责所有 GitHub 写操作和状态流转 |
 | `.github/scripts/check_links.py` | 确定性检查：相对链接是否有效、README 是否索引了每篇文章、文章编号是否连续 |
 | `.github/workflows/claude-*.yml` | 五个阶段的工作流 |
@@ -156,7 +156,7 @@ GitHub 有一条防递归规则：用 `GITHUB_TOKEN` 产生的事件（建 issue
 
    | 变量 | 默认值 | 说明 |
    |---|---|---|
-   | `CODEX_MODEL` | `gpt-6.1-sol` | 五个阶段通过代理使用的模型。覆盖时选用代理支持且兼容 Responses API、结构化输出和网页检索的模型 |
+   | `CODEX_MODEL` | `gpt-6.2-sol` | 五个阶段通过代理使用的模型。覆盖时选用代理支持且兼容 Responses API、结构化输出和网页检索的模型 |
    | `CLAUDE_AUTO_FIX` | `true` | 审查后是否自动分派修复 |
    | `CLAUDE_AUTO_FIX_SEVERITIES` | `low,medium` | 哪些严重程度可以自动修复；`high` 默认需要人工加标签 |
    | `CLAUDE_MAX_ROUNDS` | `3` | 每个 issue 的最大修复轮次 |

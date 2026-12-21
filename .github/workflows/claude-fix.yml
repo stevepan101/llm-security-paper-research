@@ -54,7 +54,7 @@ jobs:
         with:
           openai-api-key: ${{ secrets.CODEX_PROXY_API_KEY }}
           responses-api-endpoint: https://sri-ai.xyz/v1/responses
-          model: ${{ vars.CODEX_MODEL || 'gpt-6.1-sol' }}
+          model: ${{ vars.CODEX_MODEL || 'gpt-6.2-sol' }}
           codex-home: ${{ runner.temp }}/codex-home
           output-schema-file: ${{ runner.temp }}/codex-home/output-schema.json
           permission-profile: content-edit

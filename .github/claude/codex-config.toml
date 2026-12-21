@@ -1,6 +1,6 @@
 # Web search runs through the model API. Local commands keep network access disabled.
 web_search = "live"
-# Use standard Responses tool declarations for the gateway's default model.
+# Use standard Responses tool declarations for the gateway's Codex models.
 model_catalog_json = "proxy-models.json"
 
 [shell_environment_policy]
