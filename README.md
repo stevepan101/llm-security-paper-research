@@ -19,7 +19,7 @@
 | 03 | [Big Sleep](ai-for-security/03-google-big-sleep.md) | Google Project Zero + DeepMind | 用变体分析找到模糊测试漏掉的 SQLite 漏洞；首次在在野利用前挫败 0-day |
 | 04 | [Claude Opus 4.6：500+ 个高危漏洞](ai-for-security/04-claude-opus-4-6-500-zero-days.md) | Anthropic，2026-02 | 不用专门 harness，靠阅读代码和提交历史挖洞 |
 | 05 | [CodeMender](ai-for-security/05-deepmind-codemender.md) | Google DeepMind，2025-10 | 重点从“找”转向“修”：72 个上游修复，并主动做安全加固 |
-| 06 | [Aardvark / Codex Security](ai-for-security/06-openai-aardvark.md) | OpenAI，2025-10 | 嵌入开发流程的持续代码安全审计，召回率 92% |
+| 06 | [Aardvark / Codex Security](ai-for-security/06-openai-aardvark.md) | OpenAI，2025-10 | 嵌入开发流程的持续代码安全审计；Aardvark 在“黄金”仓库基准上的召回率为 92%（评测包含已知漏洞和人工植入漏洞） |
 | 07 | [XBOW 登顶 HackerOne](ai-for-security/07-xbow-hackerone.md) | XBOW，2025-06 | 在真实赏金平台上胜过人类；用验证器消除误报 |
 | 08 | [GTG-1002：AI 主导的网络间谍行动](ai-for-security/08-anthropic-gtg-1002-ai-espionage.md) | Anthropic，2025-11 | 攻击者用 AI agent 完成 80–90% 的战术操作，是威胁模型的实证更新 |
 | 09 | [ReSym](ai-for-security/09-resym-ccs24.md) | **CCS 2024 Distinguished Paper** | 用 LLM 加 Prolog 推理，从剥离的二进制中恢复变量和结构体 |
